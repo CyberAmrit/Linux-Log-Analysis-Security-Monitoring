@@ -2,7 +2,7 @@
 # Day 3 - Cybersecurity Internship
 
 from datetime import datetime
-log_file = "data/sudo-authentication.txt"
+log_file = "sudo-authentication.txt"
 
 total_lines = 0
 sudo_events = 0
@@ -149,7 +149,7 @@ print("\nSeverity classification completed.")
 # DAY 5 - SUSPICIOUS ACTIVITY DETECTION
 # ==========================================
 
-test_log_file = "data/day-5-test-logs.txt"
+test_log_file = "day-5-test-logs.txt"
 
 failed_attempts = {}
 invalid_user_events = 0
