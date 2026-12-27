@@ -80,3 +80,9 @@ Learning Outcomes
 Conclusion
 
 This project provided practical experience in Linux log analysis and basic security monitoring. It helped develop foundational skills in authentication-event analysis, suspicious activity detection, Python scripting, and security documentation.
+
+## How to Run (Updated)
+
+Run with default files:
+```bash
+python log_analyser.py
